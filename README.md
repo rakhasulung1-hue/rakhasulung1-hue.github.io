@@ -1,26 +1,21 @@
-# Portofolio pribadi
+# Portofolio pribadi — Rakha Prasetyo
 
-Website portofolio statis berbahasa Indonesia. Tidak perlu instalasi atau build tools: cukup unggah file-file ini ke GitHub Pages.
+Website statis HTML, CSS, dan JavaScript, dipublikasikan lewat GitHub Pages.
 
-## Ubah isi portofolio
+Situs online: https://rakhasulung1-hue.github.io  
+Repository: https://github.com/rakhasulung1-hue/rakhasulung1-hue.github.io
 
-Buka index.html dengan editor teks, lalu cari dan ganti contoh berikut:
+## Ubah konten contoh
 
-- Nama "Raka Pratama" yang tampil di header, hero, dan footer.
-- Deskripsi hero, kota, fokus pekerjaan, dan bagian Tentang.
-- Nama proyek, peran, tahun, dan detail visual tiap kartu proyek.
-- halo@example.com: alamat email pada bagian kontak.
-- Tautan LinkedIn, Instagram, dan GitHub pada bagian bawah.
+Buka index.html di editor teks. Ganti bagian berikut dengan data yang benar:
 
-Bagian tampilan diatur di style.css. Menu ponsel dan tahun otomatis diatur di script.js.
+- Web Developer & UI/UX Designer di bagian perkenalan dan keahlian.
+- Nama, ringkasan, kategori, dan tahun proyek contoh: Kopi Pagi, Flow Finance, dan Nova Studio.
+- Email emailkamu@example.com serta tautan LinkedIn, Instagram, dan GitHub.
+- Ilustrasi profil berbasis inisial RP dapat diganti dengan foto Rakha saat sudah tersedia.
 
-Semua nama, deskripsi, proyek, dan kontak di situs ini masih contoh. Ganti sebelum membagikan situs ke publik. Foto belum digunakan; area visual proyek dibuat dengan CSS sehingga situs tetap bisa langsung dibuka.
+Nama Rakha Prasetyo sudah dimasukkan. Profesi, deskripsi, proyek, dan kontak masih contoh. CSS untuk layout, warna, dan tampilan mobile ada di style.css. Menu mobile dan tahun footer ada di script.js.
 
-## Publikasikan gratis dengan GitHub Pages
+## Perbarui website
 
-1. Buat repository publik bernama rakhasulung1-hue.github.io di akun GitHub rakhasulung1-hue.
-2. Unggah index.html, style.css, dan script.js ke folder utama repository.
-3. Di repository, buka Settings → Pages. Pada Build and deployment, pilih Deploy from a branch, lalu pilih main dan folder /(root).
-4. Tunggu proses publikasi. Alamat situsnya akan menjadi https://rakhasulung1-hue.github.io.
-
-GitHub Pages gratis untuk repository publik di GitHub Free. Situs yang dipublikasikan akan bisa dilihat siapa saja.
+Edit file yang diperlukan, lalu unggah perubahan ke repository dan commit ke branch main. GitHub Pages akan menjalankan deployment otomatis dari main / root.
