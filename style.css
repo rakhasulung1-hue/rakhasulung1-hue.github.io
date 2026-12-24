@@ -74,3 +74,38 @@ body{background:#fff;color:#171923}
   .profile-backdrop:before{width:204px;height:204px;top:48px}
   .about-band{background:#f7f7fa}
 }
+
+/* Palet biru navy mengikuti seragam dan ruang server pada foto Rakha. */
+:root{--ink:#172033;--muted:#687386;--paper:#fff;--purple:#2563eb;--purple-dark:#1d4ed8;--pink:#38bdf8;--lav:#eff6ff;--line:#e2e8f0}
+.brand-mark{background:#2563eb}
+.nav-cta,.button-primary,.contact-button{background:#2563eb}
+.nav-cta:hover,.button-primary:hover,.contact-button:hover{background:#1d4ed8}
+.hero{background:#fff}
+.name-accent,.contact h2 em,.eyebrow-line,.period,.role-line span,.contact-star{color:#2563eb}
+.eyebrow-line{border-color:#2563eb}
+.profile-backdrop{width:min(355px,75%);height:405px;position:relative;overflow:hidden;border:5px solid #fff;border-radius:16px;background:#dbeafe;box-shadow:0 18px 45px #17203320}
+.profile-backdrop:before{display:none}
+.profile-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 22%;border-radius:11px}
+.profile-topline{z-index:3;left:12px;right:12px;top:12px;padding:7px 10px;border-radius:999px;background:#fffF;color:#26344d}
+.profile-topline span:last-child{color:#2563eb}
+.profile-label{z-index:4;border:1px solid #e8edf5;box-shadow:0 8px 20px #17203318}
+.label-initials{background:#eff6ff;color:#2563eb}
+.label-arrow,.card-role b,.mini-star,.card-spark span,.project-open,.skill-index,.skill-arrow,.back-top:hover{color:#2563eb}
+.floating-card{border-color:#e8edf5;box-shadow:0 8px 22px #17203314}
+.availability i{background:#2563eb;box-shadow:0 0 0 4px #2563eb1b}
+.intro-strip{background:#f7f9fc;border-color:#e8edf5}
+.strip-label span,.strip-link{color:#2563eb}
+.about-band{background:#f6f8fc;color:#172033}
+.about-heading h2 em{color:#2563eb}
+.skills-list,.skill-row{border-color:#e2e8f0}
+.skill-row p,.about-paragraph{color:#647084}
+.contact-bottom,.footer{border-color:#e2e8f0}
+.email-note{color:#3e4a5e}
+.footer-note,.back-top,.copyright{color:#687386}
+@media(max-width:650px){
+  .profile-backdrop{width:253px;height:318px}
+  .profile-photo{object-position:50% 22%}
+  .site-nav{border-color:#e2e8f0;box-shadow:0 12px 28px #17203314}
+  .menu-toggle{border-color:#dbe2ed;color:#344054}
+  .about-band{background:#f6f8fc}
+}
