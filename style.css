@@ -4,3 +4,73 @@
 @media(max-width:900px){.topbar{padding:0 5%}.hero{padding-left:5%;padding-right:5%;gap:2vw}.hero h1{font-size:clamp(44px,6.2vw,63px)}.hero-visual{transform:scale(.9);margin:0 -20px}.section-wrap{padding-left:5%;padding-right:5%}.intro-strip{padding-left:5%;padding-right:5%;grid-template-columns:.7fr 2fr}.strip-link{display:none}.scroll-cue{left:5%}.project-image{height:255px}.about-inner{gap:6vw}.footer{grid-template-columns:1fr 1.2fr auto}.copyright{display:none}}
 @media(max-width:650px){.topbar{height:70px;padding:0 6%}.brand-mark{width:36px;height:36px}.menu-toggle{display:block;border:1px solid #e4dce9;border-radius:7px;background:#fff;padding:9px 12px;color:#51485a;font:600 10px var(--body)}.nav-cta{display:none}.site-nav{display:none;position:absolute;top:61px;left:5%;right:5%;padding:17px 19px;background:#fff;border:1px solid #eee7f2;border-radius:10px;box-shadow:0 12px 28px #22122c1c;flex-direction:column;align-items:flex-start;gap:18px}.site-nav.is-open{display:flex}.hero{display:flex;flex-direction:column;align-items:stretch;padding:57px 6% 63px;gap:18px;min-height:auto}.hero h1{font-size:clamp(48px,13vw,70px)}.hero-intro{font-size:11px}.role-line{font-size:14px}.hero-actions{gap:8px}.button{padding:0 13px;font-size:9px;gap:13px}.hero-foot{margin-top:25px;font-size:7px}.hero-visual{height:355px;transform:none;margin:0 -14px}.profile-backdrop{height:318px;width:253px}.profile-backdrop:before{width:204px;height:204px;top:50px}.portrait{transform:translateX(-50%) scale(.8);transform-origin:bottom center;bottom:43px}.profile-label{bottom:10px}.orbit-a{width:330px;height:240px}.orbit-b{width:275px;height:330px}.card-role{left:3px;top:65px}.card-spark{right:3px;bottom:60px}.visual-side-note{right:-1%;font-size:6px}.scroll-cue{left:6%;bottom:18px;font-size:6px}.intro-strip{display:block;padding:20px 6%}.strip-label{margin-bottom:11px}.strip-copy{font-size:12px}.work{padding-top:70px;padding-bottom:76px}.section-head{display:block;margin-bottom:26px}.section-head h2{font-size:43px}.section-description{margin-top:13px;max-width:330px}.project-grid{grid-template-columns:1fr;gap:26px}.project-image{height:300px}.about-band{padding:70px 0}.about-inner{display:block}.about-heading h2{font-size:47px}.about-paragraph{font-size:10px;margin:15px 0 29px}.skill-row{padding:14px 0}.contact{padding-top:67px;padding-bottom:46px}.contact-main{align-items:flex-end;gap:10px;flex-wrap:wrap}.contact h2{font-size:clamp(45px,12vw,63px)}.contact-button{padding:12px 13px;gap:15px;font-size:9px}.contact-bottom{align-items:flex-start;flex-direction:column;gap:13px}.social-links{gap:11px;flex-wrap:wrap}.footer{padding-top:15px;padding-bottom:15px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:13px}.footer-note{order:3;flex-basis:100%}.copyright{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+
+/* Tema minimalis terang, terinspirasi dari referensi portofolio Ananda. */
+:root{--ink:#171923;--muted:#687080;--paper:#fff;--purple:#6d28d9;--purple-dark:#5820b5;--pink:#6d28d9;--lav:#f3efff;--line:#e7e8ed;--display:'Manrope',Arial,sans-serif;--body:'DM Sans',Arial,sans-serif}
+body{background:#fff;color:#171923}
+.topbar{background:#fff;border-bottom:1px solid #f1f1f4}
+.brand-mark{background:var(--purple);box-shadow:none;border-radius:10px}
+.brand-copy small{color:#898d99}
+.site-nav a:hover,.site-nav a.active{color:var(--purple)}
+.nav-cta,.button-primary,.contact-button{background:var(--purple);box-shadow:none;border-radius:999px}
+.nav-cta:hover,.button-primary:hover,.contact-button:hover{background:var(--purple-dark)}
+.hero{background:#fff}
+.eyebrow{color:#777d89}
+.eyebrow-line{border-color:var(--purple)}
+.hero h1{color:#171923;letter-spacing:-.065em}
+.name-accent,.contact h2 em{color:var(--purple)}
+.period,.role-line span,.contact-star{color:var(--purple)}
+.role-line{color:#4b5160}
+.hero-intro,.section-description,.about-paragraph{color:#6b7280}
+.button{border-radius:999px}
+.button-quiet{background:#fff;border-color:#dedfe6}
+.hero-foot{border-color:#ececf1}
+.availability i{background:#6d28d9;box-shadow:0 0 0 4px #6d28d91b}
+.hero-location{border-color:#e4e5eb}
+.hero-orbit{display:none}
+.profile-backdrop{border:0;border-radius:0;background:transparent;box-shadow:none}
+.profile-backdrop:before{top:53px;width:245px;height:245px;background:var(--purple);border-radius:50%}
+.profile-topline{color:#6d28d9}
+.profile-topline span:last-child{color:#6d28d9}
+.portrait-head{background:#bf806c;box-shadow:inset 10px -5px 0 #aa6d60}
+.portrait-body{background:#8783a1}
+.profile-label{border:1px solid #eeeef2;box-shadow:0 8px 22px #1719230c}
+.label-initials{background:#f1ebff;color:var(--purple)}
+.label-arrow,.scroll-icon{color:var(--purple)}
+.floating-card{border-color:#ececf1;box-shadow:0 8px 22px #1719230c;border-radius:8px}
+.mini-star,.card-spark span{color:var(--purple)}
+.card-role b{color:var(--purple)}
+.visual-side-note{color:#858a96}
+.scroll-cue{color:#858a96}
+.scroll-icon{border-color:#dedfe6}
+.intro-strip{background:#f8f7fb;border-color:#eeedf3}
+.strip-label{color:#747987}
+.strip-label span,.strip-link{color:var(--purple)}
+.strip-copy{color:#272a34}
+.work{background:#fff}
+.eyebrow.dark{color:#777d89}
+.project-image{border-radius:8px;box-shadow:none}
+.project-image:hover{box-shadow:0 12px 26px #17192314}
+.project-meta h3{color:#1b1d26}
+.project-meta p,.project-type{color:#717784}
+.project-open{color:var(--purple);box-shadow:0 2px 8px #17192312}
+.about-band{background:#f7f7fa;color:#171923}
+.about-heading .eyebrow{color:#777d89}
+.about-heading h2 em{color:var(--purple)}
+.skills-list,.skill-row{border-color:#e2e3e9}
+.skill-index,.skill-arrow{color:var(--purple)}
+.skill-row p{color:#6b7280}
+.contact{background:#fff}
+.contact-bottom{border-color:#e7e8ed}
+.email-note{color:#454a56}
+.social-links{color:#737987}
+.footer{border-color:#e7e8ed}
+.footer-note,.back-top,.copyright{color:#777d89}
+.back-top:hover{color:var(--purple)}
+@media(max-width:650px){
+  .site-nav{border-color:#e8e5ed;box-shadow:0 12px 28px #17192312}
+  .menu-toggle{border-color:#dedfe6;color:#454a56}
+  .hero{background:#fff}
+  .profile-backdrop:before{width:204px;height:204px;top:48px}
+  .about-band{background:#f7f7fa}
+}
